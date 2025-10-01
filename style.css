@@ -1,0 +1,59 @@
+/* Gaya Global */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+/* Header */
+#header{
+    background-color: rgb(73, 81, 104);
+    padding: 15px;
+    text-align: center;
+}
+
+/* Container */
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px;
+}
+
+/* Profil */
+.profil{
+    width: 350px;
+    text-align: center;
+}
+
+ .profil img{
+    border-radius: 50%; /* Buat gambar profil menjadi bulat */
+ }
+
+/* Galeri */
+.galeri{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+ /* Kartu Aktivitas */
+ .kartu-aktivitas{
+    background-color: rgb(73, 81, 104);
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 200px;
+ }
+
+ /* Efek Hover */
+ .kartu-aktivitas{
+    box-shadow: 3px 6px 9px black;
+    border-color: #aaa;
+
+ }
